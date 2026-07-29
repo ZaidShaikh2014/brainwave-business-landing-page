@@ -69,6 +69,11 @@ body{
     font-size: 21px;
 }
 
+.content-footer a{
+    text-decoration: none;
+    
+}
+
 
 /* sixth part */
 .btn-custom{
